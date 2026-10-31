@@ -2,8 +2,11 @@
   <div class="container">
     <div class="row border-bottom pb-5 justify-content-between">
       <div class="col-12 text-center section-sm">
-        <a href="{{ site.BaseURL }}">
+        {{/* <a href="{{ site.BaseURL }}#project">
           {{ partial "image.html" (dict "Src" site.Params.logo "Alt" site.Title "Class" "img-fluid") }}
+        </a> */}}
+        <a href="{{ site.BaseURL }}/project">
+          <img src="/images/project/project_banner.png" alt="Project" class="img-fluid">
         </a>
       </div>
       <div class="col-md-3 col-sm-6">
