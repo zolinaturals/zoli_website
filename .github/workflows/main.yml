@@ -1,4 +1,9 @@
-name: Deploy Hugo site to GitHub Pages
+name: Deploy Hugo site to GitHub Pages (OLD, Hugo 0.152.2)
+
+# FALLBACK pipeline, kept for a quick revert. The current one is hugo-new.yml.
+# On push it only runs when the repository variable USE_OLD_HUGO is "true"
+# (Settings -> Secrets and variables -> Actions -> Variables).
+# "Run workflow" in the Actions tab always runs it.
 
 on:
   push:
@@ -22,6 +27,7 @@ defaults:
 
 jobs:
   build:
+    if: github.event_name == 'workflow_dispatch' || vars.USE_OLD_HUGO == 'true'
     runs-on: ubuntu-latest
     env:
       DART_SASS_VERSION: 1.93.2
