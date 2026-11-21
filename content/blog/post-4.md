@@ -2,7 +2,7 @@
 title: "🍂 JESEN V ZNAMENJU MOČI NARAVE 🌿🐝☕"
 date: 2026-08-28T12:00:00+06:00
 draft: false
-description : "this is a meta description"
+description: "Jesen v znamenju Moči narave: tri brezplačne delavnice o čebelarstvu, zeliščih in čajih."
 # image: "images/blog/Delavnice_jesen.jpg"
 image: "images/blog/Delavnice_jesen.jpg"
 author: "Gorazd Hribar"

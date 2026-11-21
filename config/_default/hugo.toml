@@ -1,7 +1,7 @@
 ######################## default configuration ####################
 # baseURL = "https://zolinaturals.github.io/zoli_website/"
 baseURL = "https://zolibynature.com/"
-title = "ZOLI website"
+title = "ZoLi – naravna kozmetika"
 theme = "hargo-hugo"
 contentDir = "content"
 
@@ -15,15 +15,6 @@ pagination.pagerSize = 10
 # post excerpt
 # see https://gohugo.io/content-management/excerpts/
 summaryLength = 20
-# google analytics
-# example: UA-123456-78, for more info,
-# read the article https://support.google.com/analytics/answer/1008080?hl=en
-googleAnalytics = "UA-123456-78"
-# disqus short name
-# we use disqus to show comments in blog posts.
-# To install disqus please follow this tutorial:
-#  https://portfolio.peter-baumgartner.net/2017/09/10/how-to-install-disqus-on-hugo/
-disqusShortname = "themefisher-template"
 timeout = "500s"
 
 ######################### Language related settings ########################
@@ -31,6 +22,9 @@ timeout = "500s"
 languageCode = "sl"
 DefaultContentLanguage = "sl"
 defaultContentLanguageInSubdir = false
+# Must stay above [languages]: in TOML every key after a [table] header belongs to that table.
+disableLanguages = []
+hasCJKLanguage = false
 
 # Not optional. If you have more than one language, you must configure them under the
 # [languages] section. Enables multilingual mode in Hugo.
@@ -44,14 +38,12 @@ weight = 1
 languageName = "English"
 languageCode = "en"
 weight = 2
+title = "ZoLi – natural cosmetics"
 
-# Disable language.
-# example: ["fr"] for disable french language.
-# see https://gohugo.io/content-management/multilingual/
-disableLanguages = []
-#  If hasCJKLanguage true, auto-detect Chinese/Japanese/Korean Languages in the content.
-# see: https://gohugo.io/getting-started/configuration/#hascjklanguage
-hasCJKLanguage = false
+# English overrides of [params] below.
+[languages.en.params]
+home = "Home"
+description = "A young company crafting natural soaps, shampoos, and body care products. High-quality, sustainable solutions for healthy skin and hair."
 
 ############################# Build ##############################
 [build]
@@ -114,8 +106,9 @@ link = "plugins/jQuery/jquery.min.js"
 link = "plugins/bootstrap/bootstrap.min.js"
 [[params.plugins.js]]
 link = "plugins/slick/slick.min.js"
-[[params.plugins.js]]
-link = "plugins/google-map/gmap.js"
+# Re-enable together with gmapAPI below if the contact map is turned on.
+# [[params.plugins.js]]
+# link = "plugins/google-map/gmap.js"
 
 
 #################### default parameters ################################
@@ -123,11 +116,11 @@ link = "plugins/google-map/gmap.js"
 logo = "images/logo.png"
 home = "Domov"
 # Meta data
-description = "A young company crafting natural soaps, shampoos, and body care products. High-quality, sustainable solutions for healthy skin and hair."
-descirption = "Mlado podjetje, ki ročno izdeluje naravna mila, šampone in izdelke za nego telesa. Kakovostni, trajnostni izdelki za zdravo kožo in lase."
-author = "Luka & Themefisher"
-# google map
-gmapAPI = "https://maps.googleapis.com/maps/api/js?key=AIzaSyCcABaamniA6OL5YvYSpB3pFMNrXwXnLwU&libraries=places"
+description = "Mlado podjetje, ki ročno izdeluje naravna mila, šampone in izdelke za nego telesa. Kakovostni, trajnostni izdelki za zdravo kožo in lase."
+author = "ZoLi – Jeras & Co. d.n.o."
+# Google map. Only needed when the contact map is enabled (data/contact.yml);
+# it then needs your own API key. Left empty so Google scripts are not loaded.
+gmapAPI = ""
 mapLatitude = "46.1639179074423"
 mapLongitude = "14.701269559794016"
 mapMarker = "images/marker.png"
@@ -142,8 +135,8 @@ location = "Gradišče pri Lukovici 5b, 1225 Lukovica, Slovenia"
 # copyright = "| Copyright &copy; 2019 [Gethugothemes](https://gethugothemes.com) All Rights Reserved |"
 copyright = "| Copyright &copy; 2025 Jeras & Co d.n.o. All Rights Reserved |"
 # Snipcart Credentials
-# TODO (lj): Initially remove snipcart functionality. Later we can add.
-snipcartApiKey = "M2E5YjA3NjMtYzRiYS00YzVjLWEyYWYtNDY5ZDI0OWZhYjg5"
+# Empty = Snipcart scripts are not loaded. Set your own key to enable a shop cart.
+snipcartApiKey = ""
 currencySymbol = "€"
 
 [params.catalogue]
@@ -190,4 +183,4 @@ link = "https://www.instagram.com/zoli_butiknarave?igsh=MW5tOXZnMmh4ZXo0ag=="
 # Contact Form
 # TODO (lj): Figure out how this works.
 [params.contact]
-formAction = "https://formspree.io/f/mqekwqgy#" # contact form works with formspree.io
+formAction = "https://formspree.io/f/mqekwqgy" # contact form works with formspree.io

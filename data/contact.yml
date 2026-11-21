@@ -15,7 +15,7 @@ contact:
 
   # Opening hour.
   openingHour:
-    enable: true
+    enable: false # hidden for now; set to true to show again
     title: "Odpiralni čas"
     dayTimeList:
       - dayTime: "Ponedeljek: 9:00 – 19:00"

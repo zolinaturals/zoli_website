@@ -1,8 +1,8 @@
 ---
-title: "FAQ"
+title: "Pogosta vprašanja"
 date: 2019-10-17T11:22:16+06:00
 draft: false
-description : "this is a meta description"
+description: "Pogosta vprašanja o naravni kozmetiki ZoLi: sestavine, veganski izdelki, naročanje, plačilo in dostava."
 ---
 
 <!-- ### Frequently Asked Questions

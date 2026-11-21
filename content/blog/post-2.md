@@ -2,7 +2,7 @@
 title: "Delavnica Zdravilni pleveli v praksi"
 date: 2026-05-28T12:00:00+06:00
 draft: false
-description : "this is a meta description"
+description: "Utrinki z delavnice Zdravilni pleveli v praksi – spoznavanje, nabiranje in uporaba zdravilnih plevelov v kuhinji."
 # image: "images/blog/Delavnica_1a.jpg"
 image: "images/blog/Delavnica_1b.jpg"
 author: "Gorazd Hribar"

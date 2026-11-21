@@ -5,7 +5,7 @@ draft: false
 # Type must be "products".
 type: "products"
 
-productID: "1"
+productID: "15"
 
 price: "0.00"
 priceBefore: ""

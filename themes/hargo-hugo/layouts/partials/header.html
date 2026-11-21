@@ -44,15 +44,13 @@
       </button> */}}
       {{ if .IsTranslated }}
       {{/* {{ i18n "language_change_lbl" }} <br> */}}
-      <ul class="language-switcher">
-        {{ range .Translations }}
-        <li>
-          <a href="{{ .RelPermalink }}">
-            {{ .Language.LanguageName }}
-          </a>
-        </li>
-        {{ end }}
-      </ul>
+      {{/* Toggle: shows only the flag of the language you switch TO (like a dark/light mode button). */}}
+      {{ range first 1 .Translations }}
+      <a class="language-switcher lang-flag" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}"
+        title="{{ .Language.LanguageName }}" aria-label="{{ i18n "language_change_lbl" }} {{ .Language.LanguageName }}">
+        {{ partial "flag.html" .Lang }}
+      </a>
+      {{ end }}
       {{ end }}
     </nav>
 

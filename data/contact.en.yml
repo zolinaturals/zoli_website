@@ -15,7 +15,7 @@ contact:
 
   # opening hour
   openingHour:
-    enable: true
+    enable: false # hidden for now; set to true to show again
     title: "Opening Hours"
     dayTimeList:
       - dayTime: "Monday: 9:00 – 19:00"

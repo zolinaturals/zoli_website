@@ -53,8 +53,10 @@ cta:
   enable: true
   title: "Naravna kozmetika"
   content: "Ko narava spregovori v jeziku znanosti."
-  # image: "images/cta.png"
-  image: "images/banner 2.png"
+  # Image on the right of the green band. Left empty on purpose (no image for now).
+  # To add one later, put the file in assets/images/ and set e.g.:
+  # image: "images/banner 2.png"
+  image: ""
   overlayImage: "images/cta-overlay.png"
   button:
     label: "Poglej produkte"

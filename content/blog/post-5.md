@@ -1,10 +1,10 @@
 ---
-title: " Zeliščarska delavnica – Moj čaj iz mojih rok – kako začeti "
+title: "Zeliščarska delavnica – Moj čaj iz mojih rok – kako začeti"
 date: 2026-09-30T12:00:00+06:00
 draft: false
-description : "this is a meta description"
-# image: "images/blog/ Delavnica_2a.jpg"
-image: "images/blog/ Delavnica_2b.jpg"
+description: "Utrinki z zeliščarske delavnice Moj čaj iz mojih rok – kako izbrati, nabrati in uporabiti zdravilne rastline."
+# image: "images/blog/Delavnica_2a.jpg"
+image: "images/blog/Delavnica_2b.jpg"
 author: "Gorazd Hribar"
 ---
 

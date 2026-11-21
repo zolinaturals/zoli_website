@@ -16,14 +16,15 @@
             <div class="project-articles">
                 <h3 class="mb-4">{{ i18n "project_events" }}</h3>
 
+                <ul>
                 {{ range .Pages.ByDate.Reverse }}
                 {{/* <article class="mb-4 pb-4 border-bottom"> */}}
 
                     <li class="mb-2">
                         <a href="{{ .RelPermalink }}">{{ .Title }}</a>
                         {{/* <a>{{ .Title }}</a> */}}
-                        — <time datetime="{{ .Date.Format " 2006-01-02" }}">{{ .Date.Format "02. Jan 2006"
-                            }}</time>
+                        {{/* time.Format translates month names into the page language. */}}
+                        — <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2. January 2006" }}</time>
                         {{/* {{ with (or {{ with (or .Params.author site.Params.author) }} · {{ . }}{{ end }} */}}
 
                     </li>
@@ -43,6 +44,7 @@
                     {{/*
                 </article> */}}
                 {{ end }}
+                </ul>
 
             </div>
 

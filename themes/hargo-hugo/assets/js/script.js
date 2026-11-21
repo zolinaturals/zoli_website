@@ -75,13 +75,8 @@ $(window).on('load', function () {
     arrows: false,
     dots: true,
     customPaging: function (slider, i) {
-
-      var slide = slider.$slides[i];
-      console.log("Slide element:", slide);
-      console.log("Data image:", $(slide).data('image'));
-
       var image = $(slider.$slides[i]).data('image');
-      return '<img class="img-fluid" src="' + image + '" alt="product-img-missing">';
+      return '<img class="img-fluid" src="' + image + '" alt="">';
     }
   });
 

@@ -20,3 +20,7 @@ faq_ask_your_question:
   other: "Zastavite nam vprašanje"
 language_change_lbl:
   other: "Spremeni jezik v:"
+product_description_tab:
+  other: "Opis"
+product_reviews_tab:
+  other: "Mnenja"

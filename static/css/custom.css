@@ -105,3 +105,27 @@ h6 {
     display: block;
     border-radius: 2px;
 }
+/* Language switcher: one flag toggle in the header (themes/hargo-hugo/layouts/partials/header.html).
+   It shows the flag of the language you switch to. */
+.language-switcher.lang-flag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1rem;
+    padding: 6px;
+    border-radius: 50%;
+    line-height: 0;
+    transition: background-color .15s ease, transform .15s ease;
+}
+
+.language-switcher .flag-icon {
+    display: block;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .15);
+}
+
+.language-switcher.lang-flag:hover,
+.language-switcher.lang-flag:focus-visible {
+    background-color: rgba(113, 154, 127, .15);
+    transform: scale(1.08);
+}

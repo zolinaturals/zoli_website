@@ -2,7 +2,7 @@
 title: "Moč narave: prvi naravni izdelki, uspešna delavnica in priprave na trajni nasad zdravilnih rastlin"
 date: 2026-06-25T12:00:00+06:00
 draft: false
-description : "this is a meta description"
+description: "Prvi naravni izdelki, uspešna delavnica in priprave na trajni nasad zdravilnih rastlin v projektu Moč narave."
 # image: "images/blog/Delavnica_1a.jpg"
 image: "images/blog/Delavnica_1a.jpg"
 author: "Gorazd Hribar"

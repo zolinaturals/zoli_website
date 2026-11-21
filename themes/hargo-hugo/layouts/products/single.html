@@ -9,7 +9,13 @@
         <!-- product image slider -->
         <div class="product-slider">
           {{ range .Params.Images }}
-          <div data-image="{{ .image | absURL }}">
+          {{/* Thumbnail for the carousel dots. Images live in assets/, so they must be
+               processed to get a published URL; a plain "images/..." path would 404. */}}
+          {{ $thumb := "" }}
+          {{ with resources.Get .image }}
+          {{ $thumb = (.Fit "200x200").RelPermalink }}
+          {{ end }}
+          <div data-image="{{ $thumb }}">
             {{ partial "image.html" (dict "Src" .image "Alt" "product-img" "Class" "img-fluid w-100") }}
           </div>
           {{ end }}
@@ -30,7 +36,8 @@
           <span class="lead text-primary font-weight-medium">{{ site.Params.currencySymbol }}{{ .Params.Price }}</span>
           {{ end }}
         </div>
-        <{{ end }} <h5>{{ i18n "short_product_description" }}</h5>
+        {{ end }}
+          <h5>{{ i18n "short_product_description" }}</h5>
           <p>{{ .Params.ShortDescription | markdownify }}</p>
           {{/* <button class="snipcart-add-item btn btn-primary" data-item-id="{{ .Params.ProductID }}"
             data-item-name="{{ .Title }}" {{ range first 1 .Params.Images }} data-item-image="{{ .image | absURL }}" {{
@@ -43,20 +50,26 @@
         <ul class="nav nav-tabs border-bottom-0" id="myTab" role="tablist">
           <li class="nav-item mr-3">
             <a class="nav-link active" id="description-tab" data-toggle="tab" href="#description" role="tab"
-              aria-controls="description" aria-selected="true">Description</a>
+              aria-controls="description" aria-selected="true">{{ i18n "product_description_tab" }}</a>
           </li>
+          {{/* Reviews tab only shows when a Disqus shortname is configured. */}}
+          {{ $disqus := site.Config.Services.Disqus.Shortname }}
+          {{ if $disqus }}
           <li class="nav-item">
             <a class="nav-link" id="reviews-tab" data-toggle="tab" href="#reviews" role="tab" aria-controls="reviews"
-              aria-selected="false">Reviews</a>
+              aria-selected="false">{{ i18n "product_reviews_tab" }}</a>
           </li>
+          {{ end }}
         </ul>
         <div class="tab-content" id="myTabContent">
           <div class="tab-pane fade show active" id="description" role="tabpanel" aria-labelledby="description-tab">
             <div class="content">{{ .Content }}</div>
           </div>
+          {{ if $disqus }}
           <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
             {{ template "_internal/disqus.html" . }}
           </div>
+          {{ end }}
         </div>
       </div>
     </div>

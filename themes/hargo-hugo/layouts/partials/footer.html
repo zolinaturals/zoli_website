@@ -5,7 +5,7 @@
         {{/* <a href="{{ site.BaseURL }}#project">
           {{ partial "image.html" (dict "Src" site.Params.logo "Alt" site.Title "Class" "img-fluid") }}
         </a> */}}
-        <a href="{{ site.BaseURL }}/project">
+        <a href="{{ "project/" | absURL }}">
           <img src="/images/project/project_banner.png" alt="Project" class="img-fluid">
         </a>
       </div>
@@ -42,11 +42,11 @@
       <div class="col-lg-4 col-md-5">
         <h5 class="font-weight-medium mb-4">{{ i18n "contact_email" }}</h5>
         <form action="{{ site.Params.contact.formAction }}" method="POST">
-          <input required type="text" class="form-control mb-2" id="name" name="name" placeholder="{{ i18n `your_name_form` | htmlEscape
+          <input required type="text" class="form-control mb-2" id="footer-name" name="name" aria-label="{{ i18n `your_name_form` }}" placeholder="{{ i18n `your_name_form` | htmlEscape
             }}">
-          <input required type="email" class="form-control mb-2" id="email" name="email" placeholder="{{ i18n `your_email_form` | htmlEscape
+          <input required type="email" class="form-control mb-2" id="footer-email" name="email" aria-label="{{ i18n `your_email_form` }}" placeholder="{{ i18n `your_email_form` | htmlEscape
             }}">
-          <textarea required name="message" id="message" class="form-control mb-2"
+          <textarea required name="message" id="footer-message" aria-label="{{ i18n `your_message_form` }}" class="form-control mb-2"
             placeholder="{{ i18n `your_message_form` | htmlEscape }}"></textarea>
           <button type="submit" value="send" class="btn btn-block btn-outline-primary rounded">{{ i18n
             `send_message_button` }}</button>
@@ -67,8 +67,10 @@
 <div id="snipcart" data-api-key="{{ . }}" hidden></div>
 {{ end }}
 
+{{ with site.Params.gmapAPI }}
 {{ "<!-- Google Maps API -->" | safeHTML }}
-<script src="{{ site.Params.gmapAPI | absURL }}"></script>
+<script src="{{ . | absURL }}"></script>
+{{ end }}
 {{ "<!-- JS Plugins -->" | safeHTML }}
 {{ range site.Params.plugins.js}}
 <script src="{{ .link | absURL }}"></script>

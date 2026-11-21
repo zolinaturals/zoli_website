@@ -3,7 +3,7 @@ title: "Projekt - Moč Narave"
 date: '2025-12-21T06:44:37+01:00'
 draft: false
 layout: project
-description : "this is a meta description"
+description: "Projekt Moč narave (LAS Srce Slovenije, ESRR): razvoj naravnih izdelkov iz zelišč in medu, delavnice in učna pot."
 ---
 
 ![Moc narave banner](/images/project/trajnostne_zgodbe_grafika_w500.png)

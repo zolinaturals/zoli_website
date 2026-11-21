@@ -13,7 +13,10 @@
         {{ end }}
       </div>
       <div class="col-lg-4 col-md-5 position-relative">
-        {{ partial "image.html" (dict "Src" .image "Alt" "image" "Class" "cta-image") }}
+        {{/* Skipped when data/homepage.yml cta.image is empty. */}}
+        {{ with .image }}
+        {{ partial "image.html" (dict "Src" . "Alt" "image" "Class" "cta-image") }}
+        {{ end }}
       </div>
     </div>
   </div>

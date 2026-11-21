@@ -6,7 +6,9 @@
 <section class="section pt-0">
   <div class="container">
     <div class="row">
-      <div class="col-lg-4 col-sm-6">
+      {{ $hours := site.Data.contact.contact.openingHour }}
+      {{ $showHours := and $hours $hours.enable }}
+      <div class="{{ if $showHours }}col-lg-4{{ else }}col-lg-6{{ end }} col-sm-6">
         {{ with site.Data.contact.contact.office }}
         <h3 class="mb-4">{{ .title | markdownify }}</h3>
         <p>{{ .content | markdownify }}</p>
@@ -22,8 +24,9 @@
           </li>
         </ul>
       </div>
+      {{ if $showHours }}
       <div class="col-lg-3 offset-lg-1 col-sm-6">
-        {{ with site.Data.contact.contact.openingHour }}
+        {{ with $hours }}
         <h3 class="mb-4">{{ .title | markdownify }}</h3>
         <ul class="list-unstyled">
           {{ range .dayTimeList }}
@@ -32,15 +35,18 @@
         </ul>
         {{ end }}
       </div>
-      <div class="col-lg-4">
+      {{ end }}
+      <div class="{{ if $showHours }}col-lg-4{{ else }}col-lg-5 offset-lg-1{{ end }}">
         <h3 class="
         mb-4">{{ i18n "contact_email" }}</h3>
         <form action="{{ site.Params.contact.formAction }}" method="POST">
-          <input type="text" required class="form-control mb-2" id="name" name="name" placeholder="Your Name">
-          <input type="email" required class="form-control mb-2" id="email" name="email" placeholder="Your Email">
-          <textarea name="message" required id="message" class="form-control mb-2"
-            placeholder="Your Message"></textarea>
-          <button type="submit" value="send" class="btn btn-block btn-outline-primary rounded">Send Now</button>
+          <input type="text" required class="form-control mb-2" id="contact-name" name="name"
+            aria-label="{{ i18n `your_name_form` }}" placeholder="{{ i18n `your_name_form` }}">
+          <input type="email" required class="form-control mb-2" id="contact-email" name="email"
+            aria-label="{{ i18n `your_email_form` }}" placeholder="{{ i18n `your_email_form` }}">
+          <textarea name="message" required id="contact-message" class="form-control mb-2"
+            aria-label="{{ i18n `your_message_form` }}" placeholder="{{ i18n `your_message_form` }}"></textarea>
+          <button type="submit" value="send" class="btn btn-block btn-outline-primary rounded">{{ i18n "send_message_button" }}</button>
         </form>
       </div>
     </div>

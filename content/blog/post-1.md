@@ -2,7 +2,7 @@
 title: "🌿 Začenjamo projekt Moč narave! 🐝"
 date: 2026-04-14T11:22:16+06:00
 draft: false
-description : "this is a meta description"
+description: "Skupaj s Čebelarskim društvom Dolsko začenjamo projekt Moč narave, podprt na razpisu LAS Srce Slovenije."
 # image: "images/blog/post-1/project_logo.png"
 image: "images/blog/post-1/project_logo_cut_small.png"
 author: "Gorazd Hribar"
