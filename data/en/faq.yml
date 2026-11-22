@@ -1,0 +1,74 @@
+# English version of data/faq.yml (used on /en/ pages).
+faqItem:
+  - title: Are your products really 100% natural?
+    content: "Our products are made from carefully selected natural ingredients.
+      They contain no synthetic fragrances, parabens, silicones or other questionable substances."
+
+  - title: Are the products suitable for sensitive skin?
+    content: "Yes, most of our products are also suitable for sensitive skin.
+      We still recommend testing on a small area of skin first."
+
+  - title: Are the products vegan?
+    content:
+      "Yes. All our products are 100% vegan and contain no ingredients of animal origin.
+      We develop them using only plant and mineral ingredients and respect
+      ethical principles towards animals and nature."
+
+  - title: Are the products tested on animals?
+    content: No. We do not test our products or ingredients on animals.
+
+  - title: How long can a product be used?
+    content: The shelf life is marked on the packaging (e.g. 12M).
+
+  - title: How should I store the products?
+    content:
+      "We recommend storing cosmetic products in a cool, dry place,
+      away from direct sunlight. Close the packaging well after each use.
+      This keeps the product's quality and effectiveness."
+
+  - title: Where are the products made?
+    content:
+      "Our products are made in Slovenia, where we prepare them in small batches
+      with great care and attention to every detail. Small-batch production lets us
+      ensure high quality, freshness and carefully chosen ingredients."
+
+  - title: How do I place an order?
+    content:
+      "You can place an order through the contact form on our website or
+      write to us at info@zoli.si or info@zolibynature.com.
+      List the products you would like and your contact details, and we will
+      let you know the next steps as soon as possible."
+
+  - title: What are the delivery costs and times?
+    content:
+      "We calculate delivery costs based on the products you choose and include them
+      in our offer. Delivery usually takes a few working days from
+      receipt of payment or confirmation of the order."
+
+  - title: Can I pick up the order in person?
+    content: "Personal pickup is possible at the company address
+      (Gradišče pri Lukovici 5b, 1225 Lukovica, Slovenia) by prior arrangement."
+
+  - title: How can I sign up for the newsletter?
+    content:
+      "You can sign up for the newsletter through the notification bar on our website
+      or the sign-up form below our contact details.
+      Subscribers receive news about new products, events,
+      exclusive discounts and pre-orders of new products."
+
+  - title: Which payment methods do you accept?
+    content:
+      "You can pay by bank transfer to the company account after receiving
+      our offer, or cash on delivery."
+
+  - title: Can I return a product?
+    content: "Unfortunately, returns are not possible because these are cosmetic products.
+      For health and hygiene reasons we cannot accept returns of opened or
+      unopened cosmetic products."
+
+  - title: How can I make a complaint?
+    content:
+      "If you have a complaint, please contact us at info@zoli.si or
+      info@zolibynature.com. Include your order number, a description of the problem
+      and, if possible, photos. We will handle your complaint
+      as soon as possible."

@@ -1,0 +1,18 @@
+{{- /*
+  Turns a site path like "products/" into a link for the current language.
+  Usage: {{ partial "lang-url.html" "products/" }}
+
+  If the page exists in the current language (e.g. content/products/_index.en.md),
+  it links there (/en/products/). If it is not translated yet, it falls back to
+  the Slovenian page, so English visitors never hit a 404.
+  External links (http..., mailto:, #...) are returned unchanged.
+*/ -}}
+{{- $url := . -}}
+{{- if or (hasPrefix $url "http") (hasPrefix $url "mailto:") (hasPrefix $url "tel:") (hasPrefix $url "#") -}}
+  {{- return $url -}}
+{{- end -}}
+{{- $path := printf "/%s" (strings.Trim $url "/") -}}
+{{- with site.GetPage $path -}}
+  {{- return .RelPermalink -}}
+{{- end -}}
+{{- return ($url | absURL) -}}

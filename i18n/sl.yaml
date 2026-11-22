@@ -24,3 +24,13 @@ product_description_tab:
   other: "Opis"
 product_reviews_tab:
   other: "Mnenja"
+read_more:
+  other: "Preberi več"
+author_by:
+  other: "Avtor:"
+watch_video:
+  other: "Poglej video"
+catalogue_download:
+  other: "Prenesi katalog (PDF)"
+catalogue_updated:
+  other: "Zadnja posodobitev:"

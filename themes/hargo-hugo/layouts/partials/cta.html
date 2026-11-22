@@ -1,6 +1,7 @@
 <!-- call to  action -->
-{{ if site.Data.homepage.cta.enable }}
-{{ with site.Data.homepage.cta }}
+{{ $home := partial "lang-data.html" "homepage" }}
+{{ if $home.cta.enable }}
+{{ with $home.cta }}
 <section class="py-4 bg-gradient position-relative">
   {{ partial "image.html" (dict "Src" .overlayImage "Alt" "image" "Class" "img-fluid overlay-image") }}
   <div class="container">
@@ -9,7 +10,7 @@
         <h2 class="text-white">{{ .title | markdownify }}</h2>
         <p class="text-white">{{ .content | markdownify }}</p>
         {{ with .button }}
-        <a href="{{ .link | absURL }}" class="btn btn-light">{{ .label }}</a>
+        <a href="{{ partial "lang-url.html" .link }}" class="btn btn-light">{{ .label }}</a>
         {{ end }}
       </div>
       <div class="col-lg-4 col-md-5 position-relative">

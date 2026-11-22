@@ -144,8 +144,9 @@ currencySymbol = "€"
 # path = "ZoLi-predstavitev_izdelkov_v2025-11.pdf"
 # path = "ZoLi-predstavitev_izdelkov_v2025-12-31.pdf"
 path = "ZoLi-predstavitev_izdelkov_v2026-03-26-skupna-brez_cenika.pdf"
-label = "Prenesi katalog (PDF)"
-version = "marec 2026"
+# Button text comes from i18n (catalogue_download), so it is translated.
+# Date of the PDF; shown as "marec 2026" / "March 2026" per language.
+updated = "2026-03-26"
 
 # Preloader
 [params.preloader]

@@ -1,0 +1,16 @@
+{{- /*
+  Returns a data file for the current language.
+  Usage: {{ $home := partial "lang-data.html" "homepage" }}
+
+  Looks for data/<lang>/<name>.yml first (e.g. data/en/homepage.yml) and falls
+  back to data/<name>.yml (the Slovenian default). The whole file is replaced,
+  so a translated file must contain every section, including "enable" flags.
+*/ -}}
+{{- $name := . -}}
+{{- $data := index site.Data $name -}}
+{{- with index site.Data site.Language.Lang -}}
+  {{- with index . $name -}}
+    {{- $data = . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}

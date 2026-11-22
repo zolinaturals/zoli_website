@@ -1,0 +1,127 @@
+# English version of data/homepage.yml (used on /en/ pages).
+# This file replaces the Slovenian one completely on English pages, so it must
+# keep every section, including the "enable" flags. Images are shared.
+############################ banner ##########################
+banner:
+  enable: true
+  title: "ZoLi: Where science meets nature"
+  content:
+    "Nature with a profession. A story every drop knows. In a world of industrially made
+    cosmetics, we have grown used to perfection without authenticity — to textures that promise
+    more than they really give. But your body deserves more: real care that respects its nature."
+  image:
+    path: "images/banner_w600.png"
+    height_px: 320
+  button:
+    enable: true
+    label: "Products"
+    link: "products/"
+  # demo video
+  video:
+    enable: false
+    videoURL: "https://youtu.be/evlTDfam5X8?si=nMcq0HTDN9pVxGk5"
+
+########################## About ##############################
+about:
+  enable: true
+  title: "A love that grew out of science"
+  content:
+    "ZoLi was born out of love — for what is natural, for purity and for the science behind
+    everyday care.<br>
+    Behind ZoLi are the two of us:
+    <ul>
+    <li>Barbara, MSc in chemical engineering, and</li>
+    <li>Gorazd, PhD in biochemistry.</li>
+    </ul>
+    We have devoted our lives to understanding molecules — the tiny particles that beauty and
+    health are made of. Working for large pharmaceutical companies, we came to know the power of
+    top-class formulation, but also its limits. That is how the wish for something more authentic
+    was born – cosmetics that do not hide nature behind glossy packaging, but respect it and bring
+    it to life."
+  image: "images/stojnica-1.jpg"
+
+about2:
+  enable: true
+  title: "From the lab to your bathroom"
+  content:
+    "She makes sure every product delights not only with its texture and scent, but also with
+    its safety, effectiveness and scientific soundness. He is a master of balance: he carefully
+    chooses natural oils, butters and extracts and combines them into a perfect synergy.
+    Together we create formulations that are clean, simple and surprisingly effective.
+    Every bar of soap, every bottle of shampoo is the result of this rare union — the power of
+    nature and the precision of science."
+  image: "images/from_lab_to_bathroom.png"
+
+###################### Call to action ########################
+cta:
+  enable: true
+  title: "Natural cosmetics"
+  content: "When nature speaks the language of science."
+  # Image on the right of the green band. Left empty on purpose (no image for now).
+  # image: "images/banner 2.png"
+  image: ""
+  overlayImage: "images/cta-overlay.png"
+  button:
+    label: "View products"
+    link: "products/"
+
+######################## raw material #######################
+# Not translated: the section is disabled.
+material:
+  enable: false
+
+########################### Advantage #########################
+advantage:
+  enable: true
+  title: "Why choose our products"
+  subtitle:
+    "Our products combine the power of nature, handcrafting and a mindful moment of care –
+    for a body that truly feels the difference."
+  image: "images/advantage.png"
+  advantageList:
+    - listItem: "100% natural, carefully selected ingredients"
+    - listItem: "Handmade with a feel for quality"
+    - listItem: "Balanced, effective care for the whole family"
+    - listItem: "Natural aromatherapy for body and mind"
+    - listItem: "A ritual, not just a product – a small everyday wellness moment"
+    - listItem: "Clean formulations, gentle even on sensitive skin"
+
+######################## Promo Video ##########################
+# Not translated: the section is disabled.
+video:
+  enable: false
+
+######################## Products #############################
+products:
+  enable: true
+  title: "Our products"
+  # Product items come from content/products (*.en.md files for English).
+
+########################## Testimonial ########################
+testimonial:
+  enable: true
+  title: "What others say about us and our products"
+  testimonialItem:
+    - name: "Sara"
+      image: "images/clients/client-woman.png"
+      designation: "Domžale"
+      content: "I really love using your products because you can tell they are made with love and are of very high quality. The bath bombs are my favourite treat – every bath is a small pleasure."
+      rating: "four"
+
+    - name: "Ana"
+      image: "images/clients/client-woman.png"
+      designation: "Lukovica"
+      content: "The shampoo is excellent for a sensitive scalp: it doesn't dry it out and leaves my hair pleasantly soft. I'm happy to use it and gladly recommend it to others."
+      rating: "five"
+
+    - name: "Katja"
+      image: "images/clients/client-woman.png"
+      designation: "Vransko"
+      content: "The shower gel won over both me and my partner. It spreads nicely, smells lovely and has become a regular in our bathroom."
+      rating: "five"
+
+    - name: "Eva"
+      image: "images/clients/client-woman.png"
+      designation: "Mengeš"
+      content: "The soap is really gentle on the skin, yet effective. After using it I feel fresh and cared for. I'm very happy with the results."
+      rating: "five"

@@ -1,15 +1,17 @@
+# English version of data/contact.yml (used on /en/ pages).
+# Keep the same structure as the Slovenian file.
 ############################# contact info ################
 contact:
   enable: true
   # office
   office:
-    title: "Company description"
+    title: "About the company"
     content:
-      "**Jeras & Co. d.n.o.** is a small family-owned company, founded in 2025, specializing
-      in the development and production of natural cosmetics and herbal-based products.
-      Under our own brand, ZoLi, we create products based on carefully selected natural
-      ingredients, knowledge of herbs, and a deep respect for nature. Our mission is to offer
-      natural, high-quality, gentle, and effective products for everyday care."
+      "**Jeras & Co. d.n.o.** is a small family company, founded in 2025, specialising
+      in the development and production of natural cosmetics and herbal products.<br><br>Under
+      our own brand **ZoLi** we create products based on carefully selected natural
+      ingredients, knowledge of herbs and respect for nature. Our mission is to offer
+      natural, high-quality, gentle and effective products for everyday care."
 
     # other information comes from "config.toml"
 

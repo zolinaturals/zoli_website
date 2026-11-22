@@ -9,14 +9,16 @@
     <div class="d-flex align-items-center gap-3 mb-4 p-3 rounded">
       <a class="btn btn-primary btn-lg" href="{{ .Path | relURL }}" target="_blank">
         <i class="bi bi-file-earmark-pdf me-2"></i>
-        {{ .label }}
+        {{ i18n "catalogue_download" }}
+        {{ with .updated }}
         <div class="small">
-          Zadnja posodobitev: {{ .version }}<br>
+          {{ i18n "catalogue_updated" }} {{ time.Format "January 2006" . }}
         </div>
+        {{ end }}
       </a>
     </div>
+    {{ end }}
     <div class="row">
-      {{ end }}
 
 
       {{ range .Data.Pages }}

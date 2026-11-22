@@ -24,3 +24,13 @@ product_description_tab:
   other: "Description"
 product_reviews_tab:
   other: "Reviews"
+read_more:
+  other: "Read more"
+author_by:
+  other: "By"
+watch_video:
+  other: "Watch video"
+catalogue_download:
+  other: "Download catalogue (PDF, in Slovenian)"
+catalogue_updated:
+  other: "Last updated:"

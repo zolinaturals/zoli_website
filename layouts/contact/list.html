@@ -1,15 +1,16 @@
 {{ define "main" }}
+{{ $contact := partial "lang-data.html" "contact" }}
 
 {{ partial "page-title.html" . }}
 
-{{ if site.Data.contact.contact.enable }}
+{{ if $contact.contact.enable }}
 <section class="section pt-0">
   <div class="container">
     <div class="row">
-      {{ $hours := site.Data.contact.contact.openingHour }}
+      {{ $hours := $contact.contact.openingHour }}
       {{ $showHours := and $hours $hours.enable }}
       <div class="{{ if $showHours }}col-lg-4{{ else }}col-lg-6{{ end }} col-sm-6">
-        {{ with site.Data.contact.contact.office }}
+        {{ with $contact.contact.office }}
         <h3 class="mb-4">{{ .title | markdownify }}</h3>
         <p>{{ .content | markdownify }}</p>
         {{ end }}
@@ -54,7 +55,7 @@
 </section>
 {{ end }}
 
-{{ if site.Data.contact.map.enable }}
+{{ if $contact.map.enable }}
 <section class="section pt-0">
   <div class="container">
     <div id="map_canvas" data-latitude="{{ with site.Params.mapLatitude }} {{ . }} {{ end }}"

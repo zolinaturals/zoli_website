@@ -1,8 +1,10 @@
 {{ define "main" }}
+{{ $contact := partial "lang-data.html" "contact" }}
+{{ $faq := partial "lang-data.html" "faq" }}
 
 {{ partial "page-title.html" . }}
 
-{{ if site.Data.contact.contact.enable }}
+{{ if $contact.contact.enable }}
 <section class="section pt-0">
   <div class="container">
     <div class="row">
@@ -26,7 +28,7 @@
           </form>
         </div>
       </div>
-      {{ with site.Data.faq}}
+      {{ with $faq}}
       <div class="col-lg-7 offset-lg-1">
         <div id="accordion" class="mt-5">
           {{ $.Scratch.Set "counter" 0 }}
