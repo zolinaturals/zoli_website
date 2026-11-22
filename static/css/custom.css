@@ -129,13 +129,3 @@ h6 {
     background-color: rgba(113, 154, 127, .15);
     transform: scale(1.08);
 }
-
-/* Product grid: give every product photo the same 4:5 frame, so photos with
-   a different shape (e.g. 2:3 or landscape) don't make one card taller.
-   "contain" never crops: the photo is scaled to fit and centred. */
-.product-card-img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: contain;
-  object-position: center;
-}
