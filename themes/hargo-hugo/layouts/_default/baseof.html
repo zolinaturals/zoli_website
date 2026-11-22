@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ with site.LanguageCode }}{{ . }}{{ else }}sl{{ end }}">
+<html lang="{{ with site.Language.Locale }}{{ . }}{{ else }}sl{{ end }}">
 {{- partial "head.html" . -}}
 
 <body>

@@ -18,8 +18,8 @@ summaryLength = 20
 timeout = "500s"
 
 ######################### Language related settings ########################
-# Default language settings. If languageCode is missing Hugo had issues.
-languageCode = "sl"
+# Default language settings ("locale" replaced "languageCode" in Hugo 0.158).
+locale = "sl"
 DefaultContentLanguage = "sl"
 defaultContentLanguageInSubdir = false
 # Must stay above [languages]: in TOML every key after a [table] header belongs to that table.
@@ -30,13 +30,13 @@ hasCJKLanguage = false
 # [languages] section. Enables multilingual mode in Hugo.
 [languages]
 [languages.sl]
-languageName = "Slovenščina"
-languageCode = "sl"
+label = "Slovenščina"
+locale = "sl"
 weight = 1
 
 [languages.en]
-languageName = "English"
-languageCode = "en"
+label = "English"
+locale = "en"
 weight = 2
 title = "ZoLi – natural cosmetics"
 
@@ -68,9 +68,12 @@ home = ["HTML", "RSS"]
 ############################# Imaging ##############################
 [imaging]
 # See https://github.com/disintegration/imaging
-# Default JPEG or WebP quality setting. Default is 75.
-quality = 90
 resampleFilter = "Lanczos"
+# Quality per format (Hugo 0.163+). Default is 75.
+[imaging.jpeg]
+quality = 90
+[imaging.webp]
+quality = 90
 
 
 ############################# Caches ###############################

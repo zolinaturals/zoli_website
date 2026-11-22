@@ -1,6 +1,5 @@
 [hugoVersion]
-extended = true
-min = "0.147.2"
+min = "0.170.0"
 
 
 [[imports]]

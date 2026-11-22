@@ -10,6 +10,9 @@ name: Deploy Hugo site (Hugo 0.170 + Dart Sass)
 #      -> Run workflow (redeploys the site right away).
 #   From then on every push deploys with the old pipeline.
 #   To go back to this one: delete the variable (or set it to false).
+#   NOTE: since the "Fix Hugo 0.170 deprecations" commit the config uses keys
+#   (locale, label, imaging.jpeg) that Hugo 0.152 does not understand, so the
+#   old pipeline only works on commits before that one.
 
 on:
   push:

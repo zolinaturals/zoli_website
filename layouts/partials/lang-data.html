@@ -7,8 +7,8 @@
   so a translated file must contain every section, including "enable" flags.
 */ -}}
 {{- $name := . -}}
-{{- $data := index site.Data $name -}}
-{{- with index site.Data site.Language.Lang -}}
+{{- $data := index hugo.Data $name -}}
+{{- with index hugo.Data site.Language.Lang -}}
   {{- with index . $name -}}
     {{- $data = . -}}
   {{- end -}}
