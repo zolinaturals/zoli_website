@@ -2,17 +2,6 @@ name: Deploy Hugo site (Hugo 0.170 + Dart Sass)
 
 # Current deploy pipeline. Since Hugo 0.170 there is no "extended" edition and
 # no LibSass, so Dart Sass must be installed for the theme's SCSS.
-#
-# QUICK REVERT to the old pipeline (main.yml, Hugo 0.152.2 extended):
-#   1. GitHub repo -> Settings -> Secrets and variables -> Actions -> Variables
-#      -> New repository variable: USE_OLD_HUGO = true
-#   2. Actions -> "Deploy Hugo site to GitHub Pages (OLD, Hugo 0.152.2)"
-#      -> Run workflow (redeploys the site right away).
-#   From then on every push deploys with the old pipeline.
-#   To go back to this one: delete the variable (or set it to false).
-#   NOTE: since the "Fix Hugo 0.170 deprecations" commit the config uses keys
-#   (locale, label, imaging.jpeg) that Hugo 0.152 does not understand, so the
-#   old pipeline only works on commits before that one.
 
 on:
   push:
@@ -24,7 +13,7 @@ permissions:
   pages: write
   id-token: write
 
-# Same group as main.yml, so the two pipelines never deploy at the same time.
+# Only one deploy at a time.
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -35,8 +24,6 @@ defaults:
 
 jobs:
   build:
-    # Skipped on push while the revert switch is on; a manual run always works.
-    if: github.event_name == 'workflow_dispatch' || vars.USE_OLD_HUGO != 'true'
     runs-on: ubuntu-latest
     env:
       # Keep these in step with the versions used locally.
