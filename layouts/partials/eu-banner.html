@@ -1,0 +1,14 @@
+{{- /*
+  EU co-financing banner ("Moč narave" project), linked to evropskasredstva.si.
+  Used in the footer and, through the eu-banner shortcode, on the project pages.
+  The image lives in assets/, so it must go through resources.Get to be
+  published (a plain <img src="/images/..."> gives a 404).
+  Optional argument: a dict with "Class" for the <img>.
+*/ -}}
+{{- $class := "img-fluid" -}}
+{{- with . }}{{ with .Class }}{{ $class = . }}{{ end }}{{ end -}}
+{{- with resources.Get "images/project/project_banner.png" -}}
+<a href="https://evropskasredstva.si" target="_blank" rel="noopener">
+  <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ i18n "eu_banner_alt" }}" class="{{ $class }}">
+</a>
+{{- end -}}

@@ -53,4 +53,4 @@ Projekt prinaša pomembne družbene in gospodarske učinke:
 
 Partnerja bosta po koncu financiranja nadaljevala z delovanjem, saj projekt temelji na vzpostavitvi trajnostnih procesov, lastnih produktov in prodajne verige.
 
-<a href="https://evropskasredstva.si" target="_blank" rel="noopener"><img src="/images/project/project_banner.png" alt="Moc narave banner"></a>
+{{< eu-banner >}}
